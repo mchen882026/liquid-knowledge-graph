@@ -1,7 +1,6 @@
 ---
 title: "Transaction Fees (Liquid)"
 tags: [concept, fees, lbtc]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

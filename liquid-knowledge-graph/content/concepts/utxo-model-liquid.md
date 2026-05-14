@@ -1,7 +1,6 @@
 ---
 title: "UTXO Model (Liquid)"
 tags: [concept, utxo, bitcoin-derived, transaction-model]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire]
 date_created: 2026-05-14
 ---
 

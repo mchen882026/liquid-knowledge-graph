@@ -1,7 +1,6 @@
 ---
 title: "AMP2 PSET Lifecycle"
 tags: [process, amp2, pset, transaction-flow]
-source_documents: [Anchorage Questionnaire]
 date_created: 2026-05-14
 ---
 

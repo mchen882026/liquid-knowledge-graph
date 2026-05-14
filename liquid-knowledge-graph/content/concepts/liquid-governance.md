@@ -1,7 +1,6 @@
 ---
 title: "Liquid Governance"
 tags: [concept, governance, federation, boards]
-source_documents: [Anchorage Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

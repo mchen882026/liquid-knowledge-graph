@@ -1,7 +1,6 @@
 ---
 title: "ELIP Process (Elements Improvement Proposals)"
 tags: [concept, governance, elip, protocol-upgrades]
-source_documents: [Anchorage Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

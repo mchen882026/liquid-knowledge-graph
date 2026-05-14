@@ -1,7 +1,6 @@
 ---
 title: "Reissuance Tokens"
 tags: [concept, issuance, supply-management, tokens]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire]
 date_created: 2026-05-14
 ---
 

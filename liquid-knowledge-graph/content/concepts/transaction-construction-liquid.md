@@ -1,7 +1,6 @@
 ---
 title: "Transaction Construction (Liquid)"
 tags: [concept, transactions, lwk, pset]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire]
 date_created: 2026-05-14
 ---
 

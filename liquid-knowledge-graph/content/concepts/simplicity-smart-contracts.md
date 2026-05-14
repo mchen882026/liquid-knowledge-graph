@@ -1,7 +1,6 @@
 ---
 title: "Simplicity Smart Contracts"
 tags: [concept, smart-contracts, simplicity, defi]
-source_documents: [Anchorage Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

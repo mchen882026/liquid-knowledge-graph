@@ -1,7 +1,6 @@
 ---
 title: "KYC/AML on Liquid"
 tags: [concept, compliance, kyc, aml]
-source_documents: [Anchorage Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

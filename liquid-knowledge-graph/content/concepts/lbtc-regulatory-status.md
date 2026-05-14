@@ -1,7 +1,6 @@
 ---
 title: "LBTC Regulatory Status"
 tags: [concept, regulatory, compliance, securities-law]
-source_documents: [Anchorage Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

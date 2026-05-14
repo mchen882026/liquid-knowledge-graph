@@ -1,7 +1,6 @@
 ---
 title: "Confidential Transactions"
 tags: [concept, privacy, cryptography, confidential-transactions]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

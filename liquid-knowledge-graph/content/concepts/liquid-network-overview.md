@@ -1,7 +1,6 @@
 ---
 title: "Liquid Network Overview"
 tags: [concept, liquid-network, bitcoin-sidechain, layer-2]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

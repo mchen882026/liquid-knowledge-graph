@@ -57,7 +57,3 @@ This is the top-level index for all Liquid Network technical knowledge derived f
 - [[privacy-compliance-liquid]]
 - [[kyc-aml-liquid]]
 
-## Questionnaire Sources
-- [[qa-anchorage-digital]]
-- [[qa-kraken-integration]]
-- [[qa-coinbase-listing]]

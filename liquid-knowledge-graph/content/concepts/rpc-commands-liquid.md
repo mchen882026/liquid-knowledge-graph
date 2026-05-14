@@ -1,7 +1,6 @@
 ---
 title: "RPC Commands (Liquid)"
 tags: [concept, rpc, node-operations, developer-tools]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire]
 date_created: 2026-05-14
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: "Replay Protection (Liquid)"
 tags: [concept, security, replay-protection, utxo]
-source_documents: [Anchorage Questionnaire]
 date_created: 2026-05-14
 ---
 

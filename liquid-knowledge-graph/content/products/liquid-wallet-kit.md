@@ -1,7 +1,6 @@
 ---
 title: "Liquid Wallet Kit (LWK)"
 tags: [product, sdk, wallet, developer-tools]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: "Liquid Federation"
 tags: [concept, governance, federation, membership]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

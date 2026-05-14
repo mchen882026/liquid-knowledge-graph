@@ -1,7 +1,6 @@
 ---
 title: "Liquid Asset Registry"
 tags: [concept, asset-registry, metadata, identity]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire]
 date_created: 2026-05-14
 ---
 

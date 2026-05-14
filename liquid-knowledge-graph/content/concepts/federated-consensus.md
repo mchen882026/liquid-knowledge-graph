@@ -1,7 +1,6 @@
 ---
 title: "Federated Consensus (Proof of Authority)"
 tags: [concept, consensus, proof-of-authority, federation]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

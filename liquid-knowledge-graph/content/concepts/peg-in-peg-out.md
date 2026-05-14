@@ -1,7 +1,6 @@
 ---
 title: "Peg-In / Peg-Out Mechanism"
 tags: [concept, bridge, peg-in, peg-out, lbtc]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

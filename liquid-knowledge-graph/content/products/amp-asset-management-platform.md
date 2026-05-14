@@ -1,7 +1,6 @@
 ---
 title: "AMP (Asset Management Platform)"
 tags: [product, amp, tokenization, compliance, regulated-assets]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

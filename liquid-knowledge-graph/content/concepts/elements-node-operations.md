@@ -1,7 +1,6 @@
 ---
 title: "Elements Node Operations"
 tags: [concept, node, operations, infrastructure]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: "Liquid Bitcoin (LBTC)"
 tags: [concept, lbtc, native-asset, bitcoin-peg]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

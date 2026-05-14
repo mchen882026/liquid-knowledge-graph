@@ -1,7 +1,6 @@
 ---
 title: "Elements Platform"
 tags: [concept, elements, open-source, bitcoin-fork]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire]
 date_created: 2026-05-14
 ---
 

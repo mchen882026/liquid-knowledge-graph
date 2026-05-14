@@ -1,7 +1,6 @@
 ---
 title: "Address Generation (Liquid)"
 tags: [concept, addresses, cryptography, confidential-addresses]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire]
 date_created: 2026-05-14
 ---
 

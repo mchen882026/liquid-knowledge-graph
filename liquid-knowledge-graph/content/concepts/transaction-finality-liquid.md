@@ -1,7 +1,6 @@
 ---
 title: "Transaction Finality (Liquid)"
 tags: [concept, finality, consensus, settlement]
-source_documents: [Anchorage Questionnaire, Kraken Questionnaire, Coinbase Questionnaire]
 date_created: 2026-05-14
 ---
 

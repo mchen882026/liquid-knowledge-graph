@@ -1,7 +1,6 @@
 ---
 title: "Transaction Serialization (Liquid)"
 tags: [concept, serialization, pset, binary-format]
-source_documents: [Anchorage Questionnaire]
 date_created: 2026-05-14
 ---
 
