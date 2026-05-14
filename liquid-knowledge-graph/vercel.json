@@ -1,6 +1,6 @@
 {
   "buildCommand": "npx quartz build",
   "outputDirectory": "public",
-  "installCommand": "npm i",
+  "installCommand": "npm i --engine-strict=false",
   "framework": null
 }
